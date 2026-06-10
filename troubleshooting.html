@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Troubleshooting Team Assistant Live for macOS.">
+  <title>Troubleshooting - Team Assistant Live</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><nav class="shell" aria-label="Main navigation"><a class="brand" href="index.html"><img src="assets/app-icon.png" alt=""><span>Team Assistant Live</span></a><div class="nav-links"><a href="privacy.html">Privacy</a><a href="consent.html">Recording consent</a><a href="troubleshooting.html">Troubleshooting</a><a href="support.html">Support</a></div></nav></header>
+  <main class="shell">
+    <article class="document">
+      <div class="eyebrow">Troubleshooting</div>
+      <h1>Common fixes</h1>
+
+      <h2>The API key is rejected</h2>
+      <ul>
+        <li>Confirm the key is active in your OpenAI account and has available API credit.</li>
+        <li>Make sure you entered an API key, not your OpenAI password or a ChatGPT subscription receipt.</li>
+        <li>Check your network connection, then validate the key again in Settings.</li>
+        <li>If you rotated the key, replace it in Team Assistant Live and complete validation again.</li>
+      </ul>
+
+      <h2>No system audio is detected</h2>
+      <ol>
+        <li>Open System Settings.</li>
+        <li>Go to Privacy &amp; Security, then Audio &amp; System Audio Recording. The wording can vary slightly by macOS release.</li>
+        <li>Enable access for Team Assistant Live.</li>
+        <li>Quit and reopen the app if macOS requests it.</li>
+      </ol>
+      <p>The app captures sound played by your Mac. It does not secretly improve the other meeting's microphone. Technology retains boundaries.</p>
+
+      <h2>Audio stopped after changing speakers</h2>
+      <p>Stop and restart listening. The app normally follows output-device changes automatically, but restarting capture is the quickest recovery if macOS does not deliver the change cleanly.</p>
+
+      <h2>Audio stopped after sleep or closing the lid</h2>
+      <p>Wake the Mac and wait briefly for the network and audio device to reconnect. If the session does not recover, stop and restart listening.</p>
+
+      <h2>A request failed while offline</h2>
+      <p>Restore the network connection and use Retry on the failed suggestion. Avoid repeatedly starting new requests while the Mac is still offline.</p>
+
+      <h2>Remove saved data</h2>
+      <p>Delete individual sessions from History. To remove all remaining local data, remove the app and its data container, then delete the Team Assistant Live API-key item from Keychain Access.</p>
+
+      <h2>Still stuck?</h2>
+      <p><a href="https://github.com/armper/team-assistant-support/issues/new">Open a support issue</a>. Include the app version, macOS version, and reproducible steps. Leave out confidential content and credentials.</p>
+    </article>
+  </main>
+  <footer><div class="shell"><span>Team Assistant Live</span><a href="index.html">Back to home</a></div></footer>
+</body>
+</html>
